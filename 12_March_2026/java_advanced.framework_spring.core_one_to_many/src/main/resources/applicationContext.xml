@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="project1"
+          class="com.capgemini.software_development_testing.java_advanced.framework_spring.core.entity.Project">
+        <constructor-arg value="1"/>
+        <constructor-arg value="Flight Reservation System"/>
+        <constructor-arg value="Java AI Based Web App"/>
+    </bean>
+
+    <bean id="project2"
+          class="com.capgemini.software_development_testing.java_advanced.framework_spring.core.entity.Project">
+        <constructor-arg value="2"/>
+        <constructor-arg value="Hospital Management System"/>
+        <constructor-arg value="Spring Boot Web Application"/>
+    </bean>
+
+    <bean id="student"
+          class="com.capgemini.software_development_testing.java_advanced.framework_spring.core.entity.Student">
+
+        <property name="id" value="1"/>
+        <property name="name" value="Raja"/>
+        <property name="mailId" value="raja@jfs11.com"/>
+        <property name="contactNumber" value="9876543210"/>
+
+        <property name="projects">
+            <list>
+                <ref bean="project1"/>
+                <ref bean="project2"/>
+            </list>
+        </property>
+
+    </bean>
+
+</beans>
