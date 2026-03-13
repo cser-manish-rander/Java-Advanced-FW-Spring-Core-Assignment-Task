@@ -1,0 +1,20 @@
+package entity;
+
+public class Product {
+
+    private int productId;
+    private String productName;
+
+    public Product() {
+    }
+
+    public Product(int productId, String productName) {
+        this.productId = productId;
+        this.productName = productName;
+    }
+
+    @Override
+    public String toString() {
+        return "Product[id=" + productId + ", name=" + productName + "]";
+    }
+}
